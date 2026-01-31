@@ -1,0 +1,29 @@
+body {
+    display: grid;
+    grid-template-areas:
+      "header header"
+      "sidebar main";
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  header {
+    grid-area: header;
+    background: #c606ec;
+    color: white;
+    padding: 10px;
+  }
+  
+  aside {
+    grid-area: sidebar;
+    background: #f4f4f4;
+    padding: 10px;
+  }
+  
+  main {
+    grid-area: main;
+    padding: 20px;
+  }
